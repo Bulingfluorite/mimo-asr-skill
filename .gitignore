@@ -1,0 +1,22 @@
+# 音频 / 转写产物
+*.mp3
+*.wav
+*.log
+*.out
+*.txt
+!requirements.txt
+
+# 缓存目录
+.asr_work_*/
+
+# 密钥与环境
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
